@@ -1,0 +1,79 @@
+{
+  "landing": {
+    "title": "UNO",
+    "subtitle": "SIN MISERICORDIA",
+    "description": "Experimenta el UNO como nunca antes. Reglas brutales, sanciones apilables y cero Misericordia.",
+    "enterName": "Ingresa tu nombre",
+    "createRoom": "Crear Sala",
+    "or": "o",
+    "roomCode": "CÓDIGO DE SALA",
+    "join": "Unirse",
+    "noMercyRules": "Reglas Sin Misericordia",
+    "players": "Hasta 6 jugadores",
+    "realtime": "Juego en tiempo real",
+    "noAccount": "Sin cuenta necesaria"
+  },
+  "rules": {
+    "stackablePenalties": {
+      "title": "Sanciones Apilables",
+      "description": "¡Las cartas +2 y +4 se pueden apilar! Si tienes la carta correcta, juégala en lugar de robar."
+    },
+    "chainableEffects": {
+      "title": "Efectos Encadenables",
+      "description": "¡Las cartas Saltar y Reversa pueden encadenarse! Sigue jugando para pasar el dolor al siguiente jugador."
+    },
+    "strictUnoRule": {
+      "title": "Regla UNO Estricta",
+      "description": "¡Debes declarar UNO cuando juegues tu penúltima carta! Falla = ¡roba 4 cartas!"
+    },
+    "sevenZeroRule": {
+      "title": "Regla 7-0",
+      "description": "Juega un 7 para cambiar manos con otro jugador. Juega un 0 para pasar las manos a la izquierda."
+    }
+  },
+  "lobby": {
+    "waiting": "Esperando jugadores...",
+    "players": "Jugadores",
+    "ready": "Listo",
+    "notReady": "No Listo",
+    "startGame": "Iniciar Juego",
+    "leaveRoom": "Salir de la Sala",
+    "shareCode": "Comparte este código con amigos:",
+    "copyCode": "Copiar Código",
+    "copied": "¡Copiado!",
+    "settings": "Configuración de Sala",
+    "maxPlayers": "Máximo de Jugadores",
+    "turnTimer": "Tiempo por Turno",
+    "noTimer": "Sin Tiempo",
+    "seconds": "segundos"
+  },
+  "game": {
+    "yourTurn": "Tu Turno",
+    "drawCard": "Robar Carta",
+    "uno": "¡UNO!",
+    "skip": "Saltar",
+    "reverse": "Reversa",
+    "draw2": "+2",
+    "draw4": "+4",
+    "wild": "Comodín",
+    "wildDraw4": "Comodín +4",
+    "chooseColor": "Elige un color",
+    "playCard": "Jugar Carta",
+    "cards": "cartas",
+    "winner": "¡Ganador!",
+    "gameOver": "Fin del Juego",
+    "playAgain": "Jugar de Nuevo",
+    "returnToLobby": "Volver al Lobby"
+  },
+  "errors": {
+    "connecting": "Conectando al servidor...",
+    "connectionFailed": "Error al conectar al servidor. Por favor recarga la página.",
+    "roomNotFound": "Sala no encontrada",
+    "roomFull": "Sala llena",
+    "notEnoughPlayers": "Se necesitan al menos 2 jugadores para comenzar"
+  },
+  "connection": {
+    "connected": "Conectado al servidor",
+    "connecting": "Conectando..."
+  }
+}

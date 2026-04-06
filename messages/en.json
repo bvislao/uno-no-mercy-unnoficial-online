@@ -1,0 +1,79 @@
+{
+  "landing": {
+    "title": "UNO",
+    "subtitle": "NO MERCY",
+    "description": "Experience UNO like never before. Brutal rules, stackable penalties, and zero mercy.",
+    "enterName": "Enter your name",
+    "createRoom": "Create Room",
+    "or": "or",
+    "roomCode": "ROOM CODE",
+    "join": "Join",
+    "noMercyRules": "No Mercy Rules",
+    "players": "Up to 6 players",
+    "realtime": "Real-time gameplay",
+    "noAccount": "No account needed"
+  },
+  "rules": {
+    "stackablePenalties": {
+      "title": "Stackable Penalties",
+      "description": "+2 and +4 cards can be stacked! If you have the matching card, play it instead of drawing."
+    },
+    "chainableEffects": {
+      "title": "Chainable Effects",
+      "description": "Skip and Reverse cards can chain! Keep playing to pass the pain to the next player."
+    },
+    "strictUnoRule": {
+      "title": "Strict UNO Rule",
+      "description": "Must declare UNO when playing your second-to-last card. Failure = draw 4 cards!"
+    },
+    "sevenZeroRule": {
+      "title": "7-0 Rule",
+      "description": "Play a 7 to swap hands with another player. Play a 0 to pass hands to the left."
+    }
+  },
+  "lobby": {
+    "waiting": "Waiting for players...",
+    "players": "Players",
+    "ready": "Ready",
+    "notReady": "Not Ready",
+    "startGame": "Start Game",
+    "leaveRoom": "Leave Room",
+    "shareCode": "Share this code with friends:",
+    "copyCode": "Copy Code",
+    "copied": "Copied!",
+    "settings": "Room Settings",
+    "maxPlayers": "Max Players",
+    "turnTimer": "Turn Timer",
+    "noTimer": "No Timer",
+    "seconds": "seconds"
+  },
+  "game": {
+    "yourTurn": "Your Turn",
+    "drawCard": "Draw Card",
+    "uno": "UNO!",
+    "skip": "Skip",
+    "reverse": "Reverse",
+    "draw2": "+2",
+    "draw4": "+4",
+    "wild": "Wild",
+    "wildDraw4": "Wild +4",
+    "chooseColor": "Choose a color",
+    "playCard": "Play Card",
+    "cards": "cards",
+    "winner": "Winner!",
+    "gameOver": "Game Over",
+    "playAgain": "Play Again",
+    "returnToLobby": "Return to Lobby"
+  },
+  "errors": {
+    "connecting": "Connecting to server...",
+    "connectionFailed": "Failed to connect to server. Please refresh the page.",
+    "roomNotFound": "Room not found",
+    "roomFull": "Room is full",
+    "notEnoughPlayers": "Need at least 2 players to start"
+  },
+  "connection": {
+    "connected": "Connected to server",
+    "connecting": "Connecting..."
+  }
+}
